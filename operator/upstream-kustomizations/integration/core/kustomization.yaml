@@ -1,8 +1,8 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
-- https://github.com/konflux-ci/integration-service/config/default?ref=7fec046b688788c42ef97eb0a62e7638ee84d980
-- https://github.com/konflux-ci/integration-service/config/snapshotgc?ref=7fec046b688788c42ef97eb0a62e7638ee84d980
+- https://github.com/konflux-ci/integration-service/config/default?ref=66b88033d5106a13084e9a2e9f06bbe1c41ca302
+- https://github.com/konflux-ci/integration-service/config/snapshotgc?ref=66b88033d5106a13084e9a2e9f06bbe1c41ca302
 - konflux-integration-runner.yaml
 
 namespace: integration-service
@@ -10,7 +10,7 @@ namespace: integration-service
 images:
 - name: quay.io/konflux-ci/integration-service
   newName: quay.io/konflux-ci/integration-service
-  newTag: 7fec046b688788c42ef97eb0a62e7638ee84d980
+  newTag: 66b88033d5106a13084e9a2e9f06bbe1c41ca302
 
 patches:
   - target:
